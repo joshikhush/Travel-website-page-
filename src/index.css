@@ -1,0 +1,17 @@
+@import "tailwindcss";
+/* slick carousel default styles */
+@import "slick-carousel/slick/slick.css";
+@import "slick-carousel/slick/slick-theme.css";
+
+/* <p className="mt-3 text-gray-600 leading-relaxed">
+          Immersed in history, London's rich seams of eye-opening antiquity are
+          everywhere. The city's buildings are striking milestones in a unique
+          and beguiling biography, and a great many of them- the Tower of
+          London, Westeminster Abbey , Big Ben - are instantly recognisable
+          landmarks. There's more than enough innovation(the shard, the Tate
+          Modern extension, the Sky Garden) to put a crackle in the air, but it
+          never drowns out London's seasoned, centuries-old narrative.
+          Architechtural grandeur risesup all around you in West End, ancient
+          remains dot the City and charming pubs punctuate the historic quaters,
+          leafy suburbs and river banks. Take your pick.
+        </p> */
